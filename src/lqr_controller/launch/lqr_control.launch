@@ -1,0 +1,14 @@
+<launch>
+    <include file="$(find wheel_leg_gazebo)/launch/wheel_leg_gazebo.launch"/>
+    <!-- 纯lqr控制,没加转向控制(会拐弯) -->
+    <!-- <node name="lqr_controller" pkg="lqr_controller" type="lqr_controller.py" output="screen"/> -->
+
+    <!-- lqr加pid转向控制,走直线运动 -->
+    <!-- <node name="lqr_and_pid_rotation" pkg="lqr_controller" type="lqr_and_pid_rotation.py" output="screen"/> -->
+
+    <!-- 新lqr加pid转向控制,做了以下调整:不用电机数据间接读取机器人速度位置,改为用里程计 -->
+    <node name="new_lqr_and_pid_rotation" pkg="lqr_controller" type="new_lqr_and_pid_rotation.py" output="screen"/>
+    
+
+    
+</launch>

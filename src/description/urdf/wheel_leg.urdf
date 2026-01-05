@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-1-g15f4949  Build Version: 1.6.7594.29634
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot name="wheel_leg">
+
+  <!-- 这部分是urdf的连杆关节描述 -->
+  <!-- link -->
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0.01131 -0.0013618 -0.00028518" rpy="0 0 0" />
+      <mass value="2.9637" />
+      <inertia ixx="0.010019" ixy="1.2169E-08" ixz="-1.4471E-05" iyy="0.0085646" iyz="-3.2427E-11" izz="0.016307" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/base_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="R1_link">
+    <inertial>
+      <origin xyz="0.020031 0.0032153 0.036102" rpy="0 0 0" />
+      <mass value="0.51378" />
+      <inertia ixx="0.00031911" ixy="6.2522E-05" ixz="-1.2478E-05" iyy="0.00083335" iyz="-6.5733E-06" izz="0.0010232" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/R1_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/R1_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="R2_link">
+    <inertial>
+      <origin xyz="0.094504 0.01087 0.013516" rpy="0 0 0" />
+      <mass value="0.18576" />
+      <inertia ixx="6.9464E-05" ixy="1.3494E-05" ixz="-4.959E-07" iyy="0.00099172" iyz="4.2803E-08" izz="0.0010559" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/R2_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/R2_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="R3_link">
+    <inertial>
+      <origin xyz="9.3251E-06 -3.9029E-05 0.046652" rpy="0 0 0" />
+      <mass value="1.3401" />
+      <inertia ixx="0.0033342" ixy="-4.1756E-07" ixz="-2.9977E-08" iyy="0.0033362" iyz="1.9449E-08" izz="0.0062772" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/R3_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/R3_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="R3f_link">
+    <inertial>
+      <origin xyz="-4.1633E-16 2.387E-15 0.015716" rpy="0 0 0" />
+      <mass value="0.086117" />
+      <inertia ixx="1.6684E-05" ixy="8.9185E-19" ixz="1.542E-20" iyy="1.6684E-05" iyz="-4.5198E-20" izz="3.2589E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/R3f_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/R3f_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="L1_link">
+    <inertial>
+      <origin xyz="0.019888 -0.0032281 0.03616" rpy="0 0 0" />
+      <mass value="0.51183" />
+      <inertia ixx="0.00031906" ixy="-6.2544E-05" ixz="-1.2478E-05" iyy="0.0008333" iyz="6.5686E-06" izz="0.0010232" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/L1_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/L1_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="L2_link">
+    <inertial>
+      <origin xyz="0.094985 -0.010648 0.013284" rpy="0 0 0" />
+      <mass value="0.18445" />
+      <inertia ixx="6.9423E-05" ixy="-1.3491E-05" ixz="-4.9888E-07" iyy="0.00099168" iyz="-4.3547E-08" izz="0.0010559" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/L2_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/L2_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="L3_link">
+    <inertial>
+      <origin xyz="-3.9672E-05 6.0291E-06 0.046652" rpy="0 0 0" />
+      <mass value="1.3401" />
+      <inertia ixx="0.0033362" ixy="-4.0828E-07" ixz="2.929E-08" iyy="0.0033342" iyz="2.0468E-08" izz="0.0062772" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/L3_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/L3_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="L3f_link">
+    <inertial>
+      <origin xyz="-1.9984E-15 -1.8596E-15 0.015716" rpy="0 0 0" />
+      <mass value="0.086117" />
+      <inertia ixx="1.6684E-05" ixy="-7.6579E-20" ixz="-1.3643E-20" iyy="1.6684E-05" iyz="7.4674E-21" izz="3.2589E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/L3f_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://description/meshes/L3f_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <!-- joint -->
+  <joint name="R1_joint" type="revolute">
+    <origin xyz="-0.001 -0.146 -0.025" rpy="1.5708 0.34907 0" />
+    <parent link="base_link" />
+    <child link="R1_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.14" upper="3.14" effort="100" velocity="6.5" />
+    <!-- <dynamics damping="1" friction="0.5" /> -->
+  </joint>
+
+  <joint name="R2_joint" type="revolute">
+    <origin xyz="0.15 0 0.0275" rpy="0 0 -1.6581" />
+    <parent link="R1_link" />
+    <child link="R2_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.14" upper="3.14" effort="100" velocity="6.5" />
+    <!-- <dynamics damping="1" friction="0.5" /> -->
+  </joint>
+
+  <joint name="R3_joint" type="continuous">
+    <origin xyz="0.25 0 0.005" rpy="0 0 2.0071" />
+    <parent link="R2_link" />
+    <child link="R3_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="100" velocity="500" />
+    <!-- <dynamics damping="0.5" friction="0.5" /> -->
+  </joint>
+
+  <joint name="R3f_joint" type="continuous">
+    <origin xyz="0.026239 0.084319 0.0328" rpy="0 0 1.9861" />
+    <parent link="R2_link" />
+    <child link="R3f_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="100" velocity="500" />
+    <!-- <dynamics damping="0.5" friction="0.5" /> -->
+  </joint>
+
+  <joint name="L1_joint" type="revolute">
+    <origin xyz="-0.001 0.14403 -0.025" rpy="-1.5708 0.34907 0" />
+    <parent link="base_link" />
+    <child link="L1_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.14" upper="3.14" effort="100" velocity="6.5" />
+    <!-- <dynamics damping="1" friction="0.5" /> -->
+  </joint>
+
+  <joint name="L2_joint" type="revolute">
+    <origin xyz="0.15 0 0.027673" rpy="0 0 1.6581" />
+    <parent link="L1_link" />
+    <child link="L2_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.14" upper="3.14" effort="100" velocity="6.5" />
+    <!-- <dynamics damping="1" friction="0.5" /> -->
+  </joint>
+
+  <joint name="L3_joint" type="continuous">
+    <origin xyz="0.25 0 0.0048" rpy="0 0 -2.0071" />
+    <parent link="L2_link" />
+    <child link="L3_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="100" velocity="500" />
+    <!-- <dynamics damping="0.5" friction="0.5" /> -->
+  </joint>
+
+  <joint name="L3f_joint" type="continuous">
+    <origin xyz="0.026239 -0.084319 0.0326" rpy="0 0 -1.9861" />
+    <parent link="L2_link" />
+    <child link="L3f_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="100" velocity="500" />
+    <!-- <dynamics damping="0.5" friction="0.5" /> -->
+  </joint>
+  <!-- <kenematic>=1表示base_link只进行运动学计算，不涉及运动学(这里可以固定连杆，在gazebo中可手动拖动连杆) -->
+  <!-- <gazebo reference="base_link">
+    <kinematic>1</kinematic>
+  </gazebo> -->
+  <!-- 加载控制器插件，并提供命名空间 -->
+  <gazebo>
+    <plugin name="gazebo_ros_control" filename="libgazebo_ros_control.so">
+      <robotNamespace>/wheel_leg</robotNamespace>
+    </plugin>
+  </gazebo>
+
+  <!-- 必需：添加gazebo标签为各个link添加颜色 -->
+  <gazebo reference="base_link">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+  <gazebo reference="L1_link">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+  <gazebo reference="L2_link">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+  <gazebo reference="L3_link">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+  <gazebo reference="L3f_link">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+  <gazebo reference="R1_link">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+  <gazebo reference="R2_link">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+  <gazebo reference="R3_link">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+  <gazebo reference="R3f_link">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+
+  <!-- 为各个关节添加传动装置以及电机 -->
+  <transmission name="tran1">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="R1_joint">
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor1">
+      <mechanicalReduction>50</mechanicalReduction>
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </actuator>
+  </transmission>
+
+  <transmission name="tran2">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="R2_joint">
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor2">
+      <mechanicalReduction>50</mechanicalReduction>
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </actuator>
+  </transmission>
+
+  <transmission name="tran3">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="R3_joint">
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor3">
+      <mechanicalReduction>50</mechanicalReduction>
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </actuator>
+  </transmission>
+
+  <transmission name="tran4">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="L1_joint">
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor4">
+      <mechanicalReduction>50</mechanicalReduction>
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </actuator>
+  </transmission>
+
+  <transmission name="tran5">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="L2_joint">
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor5">
+      <mechanicalReduction>50</mechanicalReduction>
+      <hardwareInterface>EffortJointInterface</hardwareInterface>
+    </actuator>
+  </transmission>
+
+  <transmission name="tran6">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="L3_joint">
+      <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor6">
+      <mechanicalReduction>50</mechanicalReduction>
+      <hardwareInterface>EffortJointInterface</hardwareInterface>
+    </actuator>
+  </transmission>
+
+
+  <!-- 设置gazebo摩擦系数：mu1为静摩擦系数，mu2为动摩擦系数 -->
+  <gazebo reference="base_link">
+    <mu>0.5</mu>
+    <mu2>0.5</mu2>
+  </gazebo>
+  <gazebo reference="R1_link">
+    <mu>0.5</mu>
+    <mu2>0.5</mu2>
+  </gazebo>
+  <gazebo reference="R2_link">
+    <mu>0.5</mu>
+    <mu2>0.5</mu2>
+  </gazebo>
+  <gazebo reference="R3_link">
+    <mu>1.2</mu>
+    <mu2>1.2</mu2>
+  </gazebo>
+  <gazebo reference="R3f_link">
+    <mu>1.2</mu>
+    <mu2>1.2</mu2>
+  </gazebo>
+  <gazebo reference="L1_link">
+    <mu>0.5</mu>
+    <mu2>0.5</mu2>
+  </gazebo>
+  <gazebo reference="L2_link">
+    <mu>0.5</mu> 
+    <mu2>0.5</mu2> 
+  </gazebo>
+  <gazebo reference="L3_link">
+    <mu>1.2</mu>
+    <mu2>1.2</mu2>
+  </gazebo>
+  <gazebo reference="L3f_link">
+    <mu>1.2</mu>
+    <mu2>1.2</mu2>
+  </gazebo>
+
+
+
+  <!-- 以下为传感器插件的导入 -->
+  <!-- 加入imu插件到base_link上 -->
+  <!-- 第一种imu -->
+  <gazebo reference="base_link">
+    <gravity>true</gravity>
+    <sensor name="imu_sensor" type="imu">
+      <always_on>true</always_on>
+      <update_rate>100</update_rate>
+      <visualize>true</visualize>
+      <topic>__default_topic__</topic>
+      <plugin filename="libgazebo_ros_imu_sensor.so" name="imu_plugin">
+      	<!--发布的话题名称-->
+        <topicName>/wheel_leg/imu</topicName>
+        <bodyName>base_link</bodyName>
+      	<!--更新频率-->
+        <updateRateHZ>100.0</updateRateHZ>
+      	<!--高斯噪声-->
+        <gaussianNoise>0.0</gaussianNoise>
+        <xyzOffset>0 0 0</xyzOffset>
+        <rpyOffset>0 0 0</rpyOffset>
+        <frameName>imu_link</frameName>
+        <initialOrientationAsReference>false</initialOrientationAsReference>
+      </plugin>
+      <pose>0 0 0 0 0 0</pose>
+    </sensor>
+  </gazebo>
+  <!-- 第二种imu -->
+  <!-- <gazebo reference="base_link">
+    <plugin filename="libgazebo_ros_imu.so" name="imu_plugin">
+      <alwaysOn>true</alwaysOn>
+      <bodyName>main_base</bodyName>
+      <updateRate>50</updateRate>
+      <serviceName>/wheel_leg/imu_service</serviceName>
+      <topicName>/bbot/imu</topicName>
+      <gaussianNoise>0</gaussianNoise>
+      <xyzOffset>0 0 0</xyzOffset>
+      <rpyOffset>0 0 0</rpyOffset>
+    </plugin>     
+  </gazebo>  -->
+
+  <!-- model 控制:使用geometry_msgs /Twist类型消息控制gazebo任意模型沿水平面移动（link、joint），尝试了一下，发现会影响仿真速度！！ -->
+  <!-- <gazebo>
+    <plugin name="object_controller" filename="libgazebo_ros_planar_move.so">
+      <commandTopic>cmd_vel</commandTopic>
+      <odometryTopic>odom</odometryTopic>
+      <odometryFrame>odom</odometryFrame>
+      <odometryRate>10.0</odometryRate>
+      <robotBaseFrame>base_link</robotBaseFrame>
+      <cmdTimeout>0.5</cmdTimeout>
+    </plugin>
+  </gazebo> -->
+
+  <!-- 里程计 -->
+  <gazebo>
+    <plugin name="p3d_base_controller" filename="libgazebo_ros_p3d.so">
+      <alwaysOn>true</alwaysOn>
+      <updateRate>50.0</updateRate>
+      <bodyName>base_link</bodyName>
+      <topicName>/wheel_leg/odom</topicName>
+      <gaussianNoise>0.00</gaussianNoise>
+      <frameName>world</frameName>
+      <xyzOffsets>0 0 0</xyzOffsets>
+      <rpyOffsets>0 0 0</rpyOffsets>
+    </plugin>
+  </gazebo>
+
+
+
+</robot>

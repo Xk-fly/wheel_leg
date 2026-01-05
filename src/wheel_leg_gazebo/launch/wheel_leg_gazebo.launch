@@ -1,0 +1,56 @@
+<launch>
+  <arg    name="model" />
+  <param    name="robot_description"    textfile="$(find description)/urdf/wheel_leg.urdf" />
+  <!-- 运行joint_state_publisher节点，发布机器人的关节状态  -->
+  <node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher" />
+  <!-- 以下节点为gui控制界面，自行解除注释 -->
+  <!-- <node    name="joint_state_publisher_gui"    pkg="joint_state_publisher_gui"    type="joint_state_publisher_gui" />  -->
+  <!-- 开启rviz并将关节位姿的tf关系发送到rviz，实现rviz与gazebo联合控制（需加载控制器），若不想联合控制，请将remap注释-->
+  <!-- <node    name="rviz"    pkg="rviz"    type="rviz" args="-d $(find description)/config/urdf_rviz.rviz" />
+  <node    name="robot_state_publisher"    pkg="robot_state_publisher"    type="robot_state_publisher" respawn="false" output="screen">
+    <remap from="/joint_states" to="/wheel_leg/joint_states" />
+  </node> -->
+
+ <!-- 相关设置 -->
+  <arg name="paused" default="true"/>
+  <arg name="use_sim_time" default="true"/>
+  <arg name="gui" default="true"/>
+  <arg name="headless" default="false"/>
+  <arg name="debug" default="false"/>
+
+  <!-- We resume the logic in empty_world.launch, changing only the name of the world to be launched -->
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(find wheel_leg_gazebo)/worlds/wheel_leg.world"/>
+    <arg name="debug" value="$(arg debug)" />
+    <arg name="gui" value="$(arg gui)" />
+    <arg name="paused" value="$(arg paused)"/>
+    <arg name="use_sim_time" value="$(arg use_sim_time)"/>
+    <arg name="headless" value="$(arg headless)"/>
+  </include>
+
+   <!-- 加载控制器 -->
+   <include file="$(find wheel_leg_control)/launch/wheel_leg_control.launch"/>
+
+
+
+  <!-- 设置机器人在gazebo中的初始位姿（单位：m|rad) -->
+  <arg name="x"  default="0.00" />
+  <arg name="y"  default="0.00" />
+  <!-- 0.40288 -->
+  <arg name="z"  default="0.403" />
+  <arg name="rx" default="0.00" />
+  <arg name="ry" default="0.00" />
+  <arg name="rz" default="0.00" />
+
+  <!-- 在gazebo中加载机器人模型 -->
+  <node    name="spawn_model"    pkg="gazebo_ros"    type="spawn_model"    args="-file $(find description)/urdf/wheel_leg.urdf -urdf -model wheel_leg -x $(arg x) -y $(arg y) -z $(arg z) -R $(arg rx) -P $(arg ry) -Y $(arg rz)"    output="screen" />
+  
+  <!-- 加载斜坡环境模型 -->
+  <!-- <node    name="spawn_ramp"    pkg="gazebo_ros"    type="spawn_model"    args="-file $(find description)/urdf/ramp.urdf -urdf -y 1 -R 1.57 -model ramp" output="screen" /> 
+  
+ 
+  <node    name="spawn_obstacle"    pkg="gazebo_ros"    type="spawn_model"    args="-file $(find description)/urdf/obstacle.urdf -urdf -y -1.5 -R -1.57 -model obstacle" output="screen" />  -->
+ 
+
+
+</launch>
